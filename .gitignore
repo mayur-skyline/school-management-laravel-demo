@@ -1,6 +1,5 @@
 /nbproject/
 /tests/
-.env
 /vendor/
 /node_modules/
 /.idea
@@ -21,7 +20,7 @@ error.log
 node_modules
 Update
 .history
-.vscode
 .fleet
 phpunit.xml
 .phpunit.result.cache
+config.bat
